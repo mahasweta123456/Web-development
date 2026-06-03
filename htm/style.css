@@ -1,0 +1,261 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#0B0B0B;
+    color:#F5F5F5;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+    background:#111111;
+    border-bottom:2px solid #D4AF37;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    color:#D4AF37;
+}
+
+#searchInput{
+    width:350px;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#1A1A1A;
+    color:white;
+    border:1px solid #D4AF37;
+}
+
+.title{
+    text-align:center;
+    margin:30px;
+    color:#D4AF37;
+}
+
+.movie-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+    gap:25px;
+    padding:30px;
+}
+
+.movie-card{
+    background:#1A1A1A;
+    border-radius:15px;
+    overflow:hidden;
+    cursor:pointer;
+    transition:0.4s;
+    border:1px solid #333;
+}
+
+.movie-card:hover{
+    transform:translateY(-8px);
+    border-color:#D4AF37;
+    box-shadow:0 0 20px rgba(212,175,55,0.3);
+}
+
+.movie-card img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+}
+
+.movie-card h3{
+    padding:10px;
+    color:#D4AF37;
+}
+
+.movie-card p{
+    padding:0 10px 15px;
+    color:#ccc;
+}
+
+.hidden{
+    display:none;
+}
+
+#showsPage{
+    padding:40px;
+}
+
+#movieName{
+    text-align:center;
+    color:#D4AF37;
+    margin-bottom:30px;
+}
+
+.show-card{
+    background:#1A1A1A;
+    margin-bottom:25px;
+    padding:25px;
+    border-radius:15px;
+}
+
+.show-card h2{
+    margin-bottom:15px;
+    color:#D4AF37;
+}
+
+.show-card button{
+    margin:8px;
+    padding:12px 18px;
+    border:none;
+    border-radius:8px;
+    background:#D4AF37;
+    color:black;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.show-card button:hover{
+    background:#F5D76E;
+}
+
+#seatPage{
+    text-align:center;
+    padding:30px;
+}
+
+.screen{
+    width:70%;
+    margin:20px auto;
+    background:white;
+    color:black;
+    padding:20px;
+    border-radius:10px;
+    font-weight:bold;
+    box-shadow:0 0 20px white;
+}
+
+#seatContainer{
+    display:grid;
+    grid-template-columns:repeat(8,50px);
+    gap:10px;
+    justify-content:center;
+    margin:30px;
+}
+
+.seat{
+    width:50px;
+    height:50px;
+    background:#444;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.seat:hover{
+    transform:scale(1.08);
+}
+
+.selected{
+    background:#28A745;
+}
+
+.booked{
+    background:#C0392B;
+    cursor:not-allowed;
+}
+
+.bookBtn{
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:10px;
+    background:#D4AF37;
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.bookBtn:hover{
+    background:#F5D76E;
+}
+
+#billPage{
+    padding:40px;
+    display:flex;
+    justify-content:center;
+}
+
+.bill-box{
+    background:#1A1A1A;
+    width:500px;
+    padding:30px;
+    border-radius:15px;
+    border:1px solid #D4AF37;
+}
+
+.bill-box p{
+    margin:15px 0;
+    font-size:18px;
+}
+
+.ticket{
+    width:500px;
+    margin:50px auto;
+    background:#1A1A1A;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    border:2px dashed #D4AF37;
+}
+
+.ticket h1{
+    color:#D4AF37;
+    margin-bottom:20px;
+}
+
+#ticketDetails{
+    font-size:18px;
+    line-height:1.8;
+}
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    #searchInput{
+        width:100%;
+    }
+
+    #seatContainer{
+        grid-template-columns:repeat(6,50px);
+    }
+    .seat{
+    width:42px;
+    height:42px;
+    border:2px solid #22c55e;
+    background:transparent;
+    color:white;
+    border-radius:8px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:12px;
+}
+
+.selected{
+    background:#22c55e;
+}
+
+.booked{
+    background:#666;
+    border-color:#666;
+}
+}

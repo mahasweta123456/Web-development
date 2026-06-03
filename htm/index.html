@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOOK MY SHOW</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            BOOK MY SHOW
+        </div>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search Movies..."
+        >
+    </header>
+
+    <!-- MOVIES PAGE -->
+
+    <section id="moviesPage">
+
+        <h1 class="title">
+            Now Showing
+        </h1>
+
+        <div class="movie-grid">
+
+            <div class="movie-card" onclick="selectMovie('Avengers Endgame')">
+               <img src="https://upload.wikimedia.org/wikipedia/en/0/0d/Avengers_Endgame_poster.jpg" alt="Avengers Endgame">
+                <h3>Avengers Endgame</h3>
+                <p>Action • Adventure</p>
+            </div>
+
+            <div class="movie-card" onclick="selectMovie('Interstellar')">
+               <img src="https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg" alt="Interstellar">
+                <h3>Interstellar</h3>
+                <p>Sci-Fi • Drama</p>
+            </div>
+
+            <div class="movie-card" onclick="selectMovie('Oppenheimer')">
+                <img src="https://upload.wikimedia.org/wikipedia/en/4/4a/Oppenheimer_%28film%29.jpg" alt="Oppenheimer">
+                <h3>Oppenheimer</h3>
+                <p>Biography • Drama</p>
+            </div>
+
+            <div class="movie-card" onclick="selectMovie('Dune')">
+                <img src="https://upload.wikimedia.org/wikipedia/en/8/8e/Dune_%282021_film%29.jpg" alt="Dune">
+                <h3>Dune</h3>
+                <p>Sci-Fi</p>
+            </div>
+
+            <div class="movie-card" onclick="selectMovie('Joker')">
+               <img src="https://upload.wikimedia.org/wikipedia/en/e/e1/Joker_%282019_film%29_poster.jpg" alt="Joker">
+                <h3>Joker</h3>
+                <p>Thriller</p>
+            </div>
+
+            <div class="movie-card" onclick="selectMovie('Batman')">
+               <img src="images/batman.jpg" width="300">
+                <h3>Batman</h3>
+                <p>Action</p>
+            </div>
+
+            <div class="movie-card" onclick="selectMovie('Inception')">
+               <img src="images/inception.jpg" width="300">
+                <h3>Inception</h3>
+                <p>Sci-Fi</p>
+            </div>
+
+            <div class="movie-card" onclick="selectMovie('John Wick 4')">
+                <img src="images/john wick.jpg" width="300">
+                <h3>John Wick 4</h3>
+                <p>Action</p>
+            </div>
+
+            <div class="movie-card" onclick="selectMovie('The Dark Knight')">
+                 <img src="images/dark knight.jpg" width="300">
+                <h3>The Dark Knight</h3>
+                <p>Crime</p>
+            </div>
+
+            <div class="movie-card" onclick="selectMovie('Spider-Man NWH')">
+                <img src="images/nowayhome.jpg" width="300">
+                <h3>Spider-Man NWH</h3>
+                <p>Action</p>
+            </div>
+
+            <div class="movie-card" onclick="selectMovie('Deadpool')">
+                <img src="images/dpool.jpg" width="300">
+                <h3>Deadpool</h3>
+                <p>Comedy</p>
+            </div>
+
+            <div class="movie-card" onclick="selectMovie('Iron Man')">
+                <img src="images/iron.jpg" width="300">
+                <h3>Iron Man</h3>
+                <p>Action</p>
+            </div>
+
+            <div class="movie-card" onclick="selectMovie('Black Panther')">
+                <img src="images/bp.jpg" width="300">
+                <h3>Black Panther</h3>
+                <p>Adventure</p>
+            </div>
+
+            <div class="movie-card" onclick="selectMovie('Doctor Strange')">
+                 <img src="images/ds.jpg" width="300">
+                <h3>Doctor Strange</h3>
+                <p>Fantasy</p>
+            </div>
+
+            <div class="movie-card" onclick="selectMovie('Top Gun Maverick')">
+                 <img src="images/tgm.jpg" width="300">
+                <h3>Top Gun Maverick</h3>
+                <p>Action</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SHOW PAGE -->
+
+    <section id="showsPage" class="hidden">
+
+        <h1 id="movieName"></h1>
+
+        <div class="show-card">
+            <h2>Screen 1 - IMAX</h2>
+
+            <button onclick="selectShow('Screen 1','10:00 AM')">10:00 AM</button>
+            <button onclick="selectShow('Screen 1','1:00 PM')">1:00 PM</button>
+            <button onclick="selectShow('Screen 1','4:00 PM')">4:00 PM</button>
+        </div>
+
+        <div class="show-card">
+            <h2>Screen 2 - Dolby</h2>
+
+            <button onclick="selectShow('Screen 2','11:00 AM')">11:00 AM</button>
+            <button onclick="selectShow('Screen 2','2:00 PM')">2:00 PM</button>
+            <button onclick="selectShow('Screen 2','5:00 PM')">5:00 PM</button>
+        </div>
+
+        <div class="show-card">
+            <h2>Screen 3 - Premium</h2>
+
+            <button onclick="selectShow('Screen 3','12:00 PM')">12:00 PM</button>
+            <button onclick="selectShow('Screen 3','3:00 PM')">3:00 PM</button>
+            <button onclick="selectShow('Screen 3','6:00 PM')">6:00 PM</button>
+        </div>
+
+    </section>
+
+    <!-- SEAT PAGE -->
+
+    <section id="seatPage" class="hidden">
+
+        <h1>Select Seats</h1>
+
+        <div class="screen">
+            SCREEN
+        </div>
+
+        <div id="seatContainer"></div>
+
+        <h2>
+            Selected Seats :
+            <span id="seatCount">0</span>
+        </h2>
+
+        <h2>
+            Total :
+            ₹<span id="totalPrice">0</span>
+        </h2>
+
+        <button class="bookBtn" onclick="showBill()">
+            Continue
+        </button>
+
+    </section>
+
+    <!-- BILL PAGE -->
+
+    <section id="billPage" class="hidden">
+
+        <h1>Booking Summary</h1>
+
+        <div class="bill-box">
+
+            <p id="billMovie"></p>
+            <p id="billScreen"></p>
+            <p id="billTime"></p>
+            <p id="billSeats"></p>
+            <p id="billAmount"></p>
+
+            <button class="bookBtn" onclick="confirmBooking()">
+                Confirm Booking
+            </button>
+
+        </div>
+
+    </section>
+
+<!-- TICKET PAGE -->
+
+<section id="ticketPage" class="hidden">
+
+    <div class="ticket">
+
+        <h1>🎟 Ticket Confirmed</h1>
+
+        <p id="ticketDetails"></p>
+
+        <button class="bookBtn" onclick="goHome()">
+             Back to home
+        </button>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

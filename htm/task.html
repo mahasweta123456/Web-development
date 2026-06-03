@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<input type="text" id="task">
+<button onclick="addTask()">Add</button>
+
+<table border="1" id="tbl">
+</table>
+
+<script>
+function addTask() {
+    let task = document.getElementById("task").value;
+
+    let row = document.getElementById("tbl").insertRow();
+
+    row.insertCell(0).innerHTML = task;
+
+    row.insertCell(1).innerHTML =
+    "<button onclick='editTask(this)'>Edit</button>";
+
+    row.insertCell(2).innerHTML =
+    "<button onclick='deleteTask(this)'>Delete</button>";
+ 
+function editTask(btn) {
+    let task = prompt("Update Task");
+    btn.parentNode.parentNode.cells[0].innerHTML = task;
+}
+
+function deleteTask(btn) {
+    btn.parentNode.parentNode.remove();
+}
+</script>
+
+</body>
+</html>

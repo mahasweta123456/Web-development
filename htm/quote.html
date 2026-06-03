@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<p id="quote">Click button</p>
+<button onclick="showQuote()">Quote</button>
+
+<script>
+let quotes = [
+"Believe in yourself",
+"Never give up",
+"Stay positive",
+"Dream big",
+"Work hard"
+];
+
+function showQuote() {
+    let i = Math.floor(Math.random()*quotes.length);
+    document.getElementById("quote").innerHTML = quotes[i];
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<textarea id="text" onkeyup="countChar()"></textarea>
+<p>Characters: <span id="count">0</span></p>
+
+<script>
+function countChar() {
+    document.getElementById("count").innerHTML =
+        document.getElementById("text").value.length;
+}
+</script>
+
+</body>
+</html>

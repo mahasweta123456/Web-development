@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<button id="btn">Hover Me</button>
+
+<script>
+let btn = document.getElementById("btn");
+
+btn.onmouseover = function() {
+    let color="#" + Math.floor(Math.random()*16777215).toString(16);
+    btn.style.backgroundColor = color;
+}
+</script>
+
+</body>
+</html>

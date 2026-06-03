@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<img id="slider" width="300">
+
+<script>
+let images = ["https://upload.wikimedia.org/wikipedia/commons/9/91/Pizza-3007395.jpg",
+"https://upload.wikimedia.org/wikipedia/commons/0/0b/RedDot_Burger.jpg",
+"https://upload.wikimedia.org/wikipedia/commons/4/45/A_small_cup_of_coffee.JPG",
+"https://upload.wikimedia.org/wikipedia/commons/6/60/Sushi_platter.jpg",
+"https://upload.wikimedia.org/wikipedia/commons/3/39/Chicken_Biryani.jpg"
+
+];
+
+let i = 0;
+document.getElementById("slider").src = images[0];
+
+setInterval(() => {
+    i = (i + 1) % images.length;
+    document.getElementById("slider").src = images[i];
+}, 3000);
+</script>
+
+</body>
+</html>

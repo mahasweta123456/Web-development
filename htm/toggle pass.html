@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<input type="password" id="pass">
+<button onclick="toggle()">Show/Hide</button>
+
+<script>
+function toggle() {
+    let p = document.getElementById("pass");
+
+    if(p.type=="password")
+        p.type="text";
+    else
+        p.type="password";
+}
+</script>
+
+</body>
+</html>
